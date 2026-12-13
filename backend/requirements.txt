@@ -1,5 +1,5 @@
 # Web framework and API
-Django==5.2.18
+Django==5.2.20
 djangorestframework==3.16.1
 
 # PostgreSQL driver
